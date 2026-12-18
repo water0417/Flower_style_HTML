@@ -1,0 +1,14 @@
+node_modules
+dist
+.git
+*.log
+.env
+.env*
+*.key
+*.pem
+
+*.csv
+*.xlsx
+*.xls
+imports/
+private-imports/

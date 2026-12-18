@@ -1,0 +1,78 @@
+.lily-home{background:var(--floral-canvas);color:var(--floral-ink)}
+.hero-art{background-image:var(--floral-image);background-color:var(--floral-canvas)}
+@media(min-width:801px){.hero-art{background-position:var(--floral-position)}}
+.opening-tint{background:linear-gradient(125deg,var(--floral-tint),transparent)}
+
+/* The approved blue master keeps its original colors; other palettes share its layout. */
+.lily-home:not([data-theme=blue]) .art-wash{background:linear-gradient(90deg,color-mix(in srgb,var(--floral-canvas) 91%,white) 0%,color-mix(in srgb,var(--floral-canvas) 70%,transparent) 27%,transparent 49%,color-mix(in srgb,var(--floral-canvas) 34%,transparent) 66%,color-mix(in srgb,var(--floral-canvas) 73%,transparent) 100%)}
+.lily-home:not([data-theme=blue]) :is(h1,.wordmark,.section-heading h2,.dialog-body h2){color:var(--floral-ink)}
+.lily-home:not([data-theme=blue]) :is(.english-line,h1 i,.section-heading>svg,.dialog-flower){color:var(--floral-accent)}
+.lily-home:not([data-theme=blue]) :is(.intro-copy,.little-note,.eyebrow,.wordmark span,.footer-note,.page-signature,.profile-label,.theme-option small){color:color-mix(in srgb,var(--floral-ink) 72%,var(--floral-canvas))}
+.lily-home:not([data-theme=blue]) :is(.hero-actions .button,.hero-actions .secondary){color:var(--floral-ink);border-bottom-color:color-mix(in srgb,var(--floral-accent) 60%,transparent)}
+.lily-home:not([data-theme=blue]) .note-line{background:var(--floral-accent)}
+.lily-home:not([data-theme=blue]) :is(.profile-avatar,.entry-tag,.entry-tag:nth-child(2)){background:var(--floral-soft);color:var(--floral-ink)}
+.lily-home:not([data-theme=blue]) .entry-tag.active{background:var(--floral-secondary-soft)}
+.lily-home:not([data-theme=blue]) .tiny-dot{background:var(--floral-accent)}
+.lily-home:not([data-theme=blue]) .entry-card{--stamp-ink:var(--floral-ink);--stamp-pale:var(--floral-soft)}
+.lily-home:not([data-theme=blue]) .entry-card:nth-child(2){--stamp-ink:var(--floral-secondary-ink);--stamp-pale:var(--floral-secondary-soft)}
+.lily-home:not([data-theme=blue]) .detail-dialog{background:color-mix(in srgb,var(--floral-canvas) 45%,white);color:var(--floral-ink)}
+.lily-home:not([data-theme=blue]) .dialog-body>.primary{background:var(--floral-ink);border-color:var(--floral-ink)}
+[data-theme=yellow] .engraved-art{filter:sepia(.48) hue-rotate(348deg) saturate(.7)}
+[data-theme=green] .engraved-art{filter:sepia(.35) hue-rotate(45deg) saturate(.7)}
+[data-theme=pink] .engraved-art{filter:sepia(.3) hue-rotate(280deg) saturate(.8)}
+[data-theme=purple] .engraved-art{filter:sepia(.25) hue-rotate(210deg) saturate(.85)}
+
+.page-footer{z-index:4}
+.theme-picker{position:relative;color:var(--floral-ink)}
+.theme-picker summary{list-style:none;display:flex;gap:9px;align-items:center;font-size:11px;cursor:pointer;user-select:none;padding:9px 12px;border:1px solid color-mix(in srgb,var(--floral-accent) 25%,transparent);border-radius:24px;background:#ffffff87;white-space:nowrap}
+.theme-picker summary::-webkit-details-marker{display:none}
+.theme-picker summary:focus-visible{outline:2px solid var(--floral-accent);outline-offset:4px}
+.theme-dot{width:9px;height:9px;border-radius:50%;background:var(--floral-accent);box-shadow:0 0 0 3px var(--floral-soft)}
+.theme-auto-label{font-size:9px;color:var(--floral-accent);border-left:1px solid var(--floral-soft);padding-left:9px}
+.theme-menu{position:absolute;bottom:calc(100% + 14px);left:50%;transform:translateX(-50%);width:250px;padding:17px 12px 11px;border:1px solid #ffffffed;border-radius:17px;background:color-mix(in srgb,var(--floral-canvas) 25%,#fff 75%);box-shadow:0 12px 42px #263f5526;z-index:5}
+.theme-menu>p{font-family:var(--display);font-size:20px;font-weight:700;margin:0 8px 15px;line-height:1.4}
+.theme-menu>p>span{display:block;font-family:var(--body);font-size:10px;font-weight:400;letter-spacing:1px;margin-top:6px;opacity:.6}
+.theme-option{display:flex;align-items:center;gap:12px;width:100%;padding:9px 10px;border:0;border-radius:9px;background:none;font-size:12px;text-align:left;min-height:43px}
+.theme-option:hover,.theme-option[aria-pressed=true]{background:color-mix(in srgb,var(--floral-soft) 65%,white)}
+.theme-option>span:nth-child(2){flex:1}
+.theme-option>svg{width:18px;height:18px;color:var(--floral-accent)}
+.theme-option small{display:block;font-size:9px;opacity:.7;margin-top:4px}
+.theme-swatch{width:18px;height:18px;border:1px solid;border-radius:50%;box-shadow:inset 0 0 0 3px #ffffff8c}
+@media(max-width:1050px){.footer-note{display:none}}
+@media(max-width:440px){.theme-picker summary{font-size:10px;padding:8px 10px}.theme-auto-label{display:none}.theme-menu{left:auto;right:0;transform:none;width:235px}.footer-inner{gap:10px}.theme-dot{width:7px;height:7px}}
+
+/* Soft lemon yellow, and atmospheric lavender with cool and warm light. */
+[data-theme=purple] .art-wash{background:radial-gradient(ellipse at 23% 26%,#faf0f970,transparent 53%),radial-gradient(ellipse at 85% 23%,#d0dbf24d,transparent 46%),radial-gradient(ellipse at 58% 86%,#d8c6ec61,transparent 54%),linear-gradient(110deg,#efebf6db 0%,#f4edf68c 30%,#eee6f014 52%,#e2e4f02e 76%,#ece6f3a3 100%)!important}
+[data-theme=purple] .hero-art{background-color:#e9e2f1}
+
+/* Small editorial invitation cards, shared by all five floral palettes. */
+.lily-home .hero-actions{gap:15px;align-items:stretch}
+.lily-home .hero-actions .editorial-card{position:relative;display:flex;align-items:center;justify-content:flex-start;gap:12px;min-height:72px;padding:13px 16px;border:1px solid color-mix(in srgb,var(--floral-accent) 45%,transparent);border-radius:2px;background:linear-gradient(125deg,#fffef6ed,#ffffffa6);color:var(--floral-ink);box-shadow:2px 4px 0 #ffffff55,0 5px 15px #253b4910;transform:rotate(-1deg);text-align:left;transition:transform .25s,box-shadow .25s,background .25s}
+.lily-home .hero-actions .editorial-card:nth-child(2){transform:rotate(1deg);background:linear-gradient(125deg,#ffffffed,color-mix(in srgb,var(--floral-soft) 45%,#fffef6))}
+.lily-home .hero-actions .editorial-card::before{content:'';position:absolute;inset:4px;border:1px solid color-mix(in srgb,var(--floral-accent) 18%,transparent);pointer-events:none}
+.lily-home .hero-actions .editorial-card::after{content:none}
+.editorial-card .card-copy{display:flex;flex-direction:column;gap:6px}
+.editorial-card .card-kicker{font-family:var(--body);font-size:8px;letter-spacing:1.5px;color:var(--floral-accent);white-space:nowrap}
+.editorial-card .card-title{font-family:var(--display);font-size:19px;line-height:1.25;white-space:nowrap;font-weight:700;letter-spacing:1px}
+.lily-home .hero-actions .editorial-card>.card-flower{display:flex;align-items:center;justify-content:center;width:28px;height:37px;color:var(--floral-accent);border-right:1px solid color-mix(in srgb,var(--floral-accent) 26%,transparent);padding-right:8px}
+.lily-home .hero-actions .editorial-card .card-flower svg{width:23px;height:29px;transform:rotate(-14deg);stroke-width:1}
+.lily-home .hero-actions .editorial-card>svg{width:13px;height:13px;margin-left:4px;align-self:flex-end;margin-bottom:3px;color:var(--floral-accent)}
+.lily-home .hero-actions .editorial-card:hover{transform:translateY(-3px) rotate(0);box-shadow:2px 6px 0 #ffffff66,0 9px 20px #253b4918;background:#fffef5}
+.lily-home .hero-actions .editorial-card:focus-visible{outline:2px solid var(--floral-accent);outline-offset:5px}
+@media(min-width:801px) and (max-height:760px),(max-width:1100px){.lily-home .hero-actions .editorial-card{min-height:61px;padding:10px 12px;gap:8px}.editorial-card .card-title{font-size:16px}.editorial-card .card-kicker{font-size:7px;letter-spacing:1px}.lily-home .hero-actions{gap:12px}}
+@media(max-width:440px){.lily-home .hero-actions .editorial-card{flex:1;padding:11px 10px;gap:7px}.lily-home .hero-actions .editorial-card>.card-flower{width:21px;padding-right:5px}.editorial-card .card-title{font-size:16px}.editorial-card .card-kicker{font-size:6px}.lily-home .hero-actions .editorial-card>svg{width:11px;margin-left:0}}
+@media(prefers-reduced-motion:reduce){.lily-home .hero-actions .editorial-card{transition:none}}
+
+/* Readable supporting copy and single-line postage lettering. */
+.lily-home .wordmark span{font-size:clamp(13px,1vw,16px)}
+.lily-home .eyebrow{font-size:clamp(12px,.95vw,15px)}
+.lily-home .intro-copy{font-size:clamp(15px,1.17vw,18px);line-height:1.9}
+.lily-home .little-note{font-size:clamp(14px,1.06vw,16px);line-height:1.65;color:color-mix(in srgb,var(--floral-ink) 77%,var(--floral-canvas))}
+.lily-home .section-heading h2{font-size:clamp(25px,2vw,32px)}
+.lily-home .stamp-paper{container-type:inline-size}
+.lily-home .postage-label{font-size:clamp(6px,4.3cqw,14px);font-weight:900;letter-spacing:.35px;white-space:nowrap;min-width:0}
+.lily-home .entry-caption{font-size:clamp(6px,4.3cqw,14px);font-weight:700;letter-spacing:.65px;white-space:nowrap;opacity:1;line-height:1.45}
+@media(min-width:801px) and (max-height:760px){.lily-home .intro-copy{font-size:14px;line-height:1.8}.lily-home .little-note{font-size:13px;margin-top:18px}.lily-home .eyebrow{font-size:11px}.lily-home .section-heading h2{font-size:25px}}
+@media(max-width:1050px){.lily-home .postage-label{letter-spacing:.15px}.lily-home .entry-caption{letter-spacing:.3px}}
+@media(max-width:440px){.lily-home .intro-copy{font-size:14px}.lily-home .little-note{font-size:13px}.lily-home .eyebrow{font-size:10px}.lily-home .section-heading h2{font-size:25px}.lily-home .postage-label,.lily-home .entry-caption{letter-spacing:0}}
+
